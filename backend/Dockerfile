@@ -34,7 +34,7 @@ RUN CGO_ENABLED=0 GOOS=${TARGETOS:-linux} GOARCH=${TARGETARCH} \
 # ca-certificates and tzdata. Kept on the same Alpine release as the builder
 # (3.24): 3.20 stopped receiving packages in 2026 and the image was six months
 # behind on base-layer CVE fixes.
-FROM alpine:3.24
+FROM alpine:3.25
 
 ARG VERSION=dev
 ARG COMMIT=unknown
